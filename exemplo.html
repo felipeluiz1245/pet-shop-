@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exemplos HTML</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Eater&display=swap" rel="stylesheet">
+  </head>
+ <style>
+  /* comentarios*/
+ h3{
+ 
+  font-family: "Eater", serif;
+  font-weight: 400;
+  font-style: normal;
+ }
+ </style>
+  <body>
+    <!-- link para a posição desejada -->
+    <a href="#banana">clique</a>
+    <!-- Esse é um cometário  (ctrl + ;)-->
+ 
+    <p>Este é um parágrafo</p>
+ 
+    <!-- Qurbra de linha -->
+    <br /><br />
+ 
+    <!-- Cabeçalhos -->
+ 
+    <h1>Cabeçalho h1</h1>
+    <h2>Cabeçalho h2</h2>
+    <h3>Cabeçalho h3</h3>
+    <h4>Cabeçalho h4</h4>
+    <h5>Cabeçalho h5</h5>
+    <h6>Cabeçalho h6</h6>
+ 
+    <!-- Marcações de formatação -->
+    <p>Texot em <b>Negrito</b></p>
+    <p>Texto em <i>Itálico</i></p>
+    <p>Texto <sub>subescrito</sub></p>
+    <p>Texto <sup>elevado</sup></p>
+ 
+    <!-- Caracteres Especiais -->
+    Menor &lt; <br />
+    Maior &gt; <br />
+    Euro &euro; <br />
+    Marca Registrada &reg; <br />
+ 
+    <h2>Para criar um parágrafo use &lt;p&gt;</h2>
+ 
+    <h1>Listas</h1>
+    <br />
+    <h2>Lista não ordenada</h2>
+ 
+    <ul>
+      <li>Sal</li>
+      <li>Coca</li>
+      <li>Banana</li>
+      <ul>
+        <li>Prata</li>
+        <li>Nanica</li>
+      </ul>
+      <li>Uva</li>
+      <li>Limão</li>
+    </ul>
+    <br />
+    <h2>Lista Ordenada</h2>
+    <ol type="I" start="13" reversed>
+      <li>Sal</li>
+      <li>Coca</li>
+      <li>Banana</li>
+      <ol>
+        <li>Prata</li>
+        <li>Nanica</li>
+      </ol>
+      <li>Uva</li>
+      <li>Limão</li>
+    </ol>
+    <br />
+    <h2>Lista de definição</h2>
+    <dl>
+      <dt>Termo</dt>
+      <dd>Descrição do termo</dd>
+      <dt>Outro termo</dt>
+      <dd>Descrição do outro termo</dd>
+    </dl>
+    <br />
+    <!-- imagens -->
+    <img
+      src="fotos/foto.jpg"
+      alt="Descrição da imagem texto alternativo"
+      height="500"
+    />
+    <br />
+    <h2>Tabelas</h2>
+    <table border="1">
+      <caption>
+        Tabela de Exemplo
+      </caption>
+      <tr>
+        <td colspan="2">Linha 1 Col 1</td>
+        <th colspan="2">Linha 1 Col 2</th>
+      </tr>
+      <tr>
+        <td>Linha 2 Col 1</td>
+        <td>Linha 2 Col 2</td>
+        <td>Linha 2 Col 3</td>
+        <td>Linha 2 Col 4</td>
+      </tr>
+      <tr>
+        <td>Linha 3 Col 1</td>
+        <td>Linha 3 Col 2</td>
+        <td rowspan="2">Linha 3 Col 3</td>
+        <td>Linha 3 Col 4</td>
+      </tr>
+      <tr>
+        <td>Linha 4 Col 1</td>
+        <td>Linha 4 Col 2</td>
+        <td>Linha 4 Col 4</td>
+      </tr>
+      <tr>
+        <td>Linha 5 Col 1</td>
+        <td>Linha 5 Col 2</td>
+        <td>Linha 5 Col 3</td>
+        <td>Linha 5 Col 4</td>
+      </tr>
+    </table>
+ 
+    <!-- links -->
+ 
+    <a href="petshop/produtos.html">Produtos</a>
+    <br />
+    <p>
+      Para acessar o google clique
+      <a href="http://www.google.com.br">aqui</a>
+    </p>
+ 
+    <h1>
+      Para abrir en nova aba clique
+      <a href="http://sp.senac.br" target="_blank">aqui</a>
+    </h1>
+ 
+    <a href="petshop/index.html">
+      <img src="fotos/foto.jpg" alt="imagem" />
+    </a>
+    <br />
+    <!-- link interno -->
+ 
+    <!-- posição desejada -->
+    <a id="banana"></a>
+ 
+    <!-- Link Email -->
+     <br>
+     <a href="mailto:seuemail@gmail.com">Enviar email</a>
+    <br>
+    <!-- Link de dowload -->
+   
+    <a href="petshop/multimidia/cao_brincando.mp4"
+    download="apresentacao.mp4">Clique para Baixar</a>
+    
+    <!-- Formulários -->
+     <br />  
+    <!-- Formulários -->
+     <form action="exemplos.html" method="get">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome"><br><br>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email"><br><br>
+      <input type="radio" name="cor" value="1"> amarelo
+      <br>
+      <input type="radio" name="cor" value="1"> preto
+      <br>
+      <input type="radio" name="cor" value="1"> vermelho
+      <br>
+      <input type="submit" value="Enviar">
+    </form>
